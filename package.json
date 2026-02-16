@@ -1,0 +1,16 @@
+{
+  "name": "fb-scraper-bot-v148-hybrid",
+  ""version": "148.5.1"",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "pino": "^9.2.0",
+    "puppeteer": "^23.5.2",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
